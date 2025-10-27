@@ -1,0 +1,33 @@
+{
+  "name": "codnite-tests",
+  "version": "1.0.0",
+  "description": "Test suite for Codnite application",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:unit": "jest --testPathPattern=unit",
+    "test:integration": "jest --testPathPattern=integration",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "test:performance": "jest --testPathPattern=performance",
+    "lighthouse:ci": "lighthouse-ci autorun",
+    "security:audit": "tsx backend/src/utils/security-audit.ts",
+    "security:scan": "npm audit && npm run security:audit"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.40.1",
+    "@testing-library/jest-dom": "^6.1.5",
+    "@testing-library/react": "^14.1.2",
+    "@testing-library/user-event": "^14.5.1",
+    "jest": "^30.2.0",
+    "supertest": "^7.1.4",
+    "ts-jest": "^29.4.4",
+    "tsx": "^4.7.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.11",
+    "@types/supertest": "^6.0.2",
+    "typescript": "^5.9.2"
+  }
+}
